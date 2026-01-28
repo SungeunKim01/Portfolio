@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background-light dark:bg-background-dark text-[#0e121b] dark:text-white font-display antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .editorial-heading {
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+  }
+  
+  .link-underline {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  
+  .skill-list {
+    line-height: 1.8;
+    letter-spacing: -0.01em;
+  }
+}
